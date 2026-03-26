@@ -44,6 +44,10 @@ npx playwright test
 
 npx playwright show-report  
 
+## Test Report Example
+
+![Playwright Report](./assets/playwright-report-todoApp.png)
+
 ## Purpose
 
 This project was created as part of learning and practicing UI test automation with Playwright, focusing on building maintainable and structured test frameworks.
